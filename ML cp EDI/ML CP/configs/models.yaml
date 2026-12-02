@@ -1,0 +1,13 @@
+
+provider: offline
+model_alias: qwen/qwen3-32b
+base_url: https://api.groq.com/openai/v1
+temperature: 0.4
+max_tokens: 1800
+concurrency: 1
+retries: 2
+seed: 20261117
+
+
+# Future API adapter settings should be supplied through environment variables.
+# Never put API keys in this file or commit credentials.

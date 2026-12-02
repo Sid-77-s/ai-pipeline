@@ -1,0 +1,60 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "▶ Run Full Pipeline (run.py)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/run.py",
+      "args": ["4"],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "▶ Run Unit Tests (pytest)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "pytest",
+      "args": ["tests", "-v"],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "▶ Generate Trajectories",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "src.synthbank.cli",
+      "args": [
+        "generate",
+        "--seeds", "seeds/seeds.jsonl",
+        "--output", "data/generated",
+        "--variants", "3"
+      ],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "▶ Compare Baselines",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "src.synthbank.cli",
+      "args": [
+        "compare",
+        "--benchmark", "data/evaluation/heldout.jsonl",
+        "--seeds", "seeds/seeds.jsonl",
+        "--variants", "3",
+        "--output", "reports/baselines_comparison.json"
+      ],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Python: Current File",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${file}",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}

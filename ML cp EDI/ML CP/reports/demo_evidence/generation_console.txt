@@ -1,0 +1,13 @@
+{
+  "dataset": "work/demo_run/generated/v1/run-20261103T152315295325Z/trajectories.jsonl",
+  "manifest": "work/demo_run/generated/v1/run-20261103T152315295325Z/manifest.json",
+  "generated": 300,
+  "accepted": 300,
+  "rejected": 0,
+  "exact_duplicates_removed": 0,
+  "near_duplicates_removed": 0,
+  "acceptance_rate": 1.0,
+  "duration_seconds": 0.3288,
+  "trajectories_per_second": 912.41,
+  "mean_quality": 1.0
+}

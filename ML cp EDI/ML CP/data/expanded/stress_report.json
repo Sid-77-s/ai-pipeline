@@ -1,0 +1,14 @@
+{
+  "seed_count": 25,
+  "variants_per_seed": 12,
+  "normal_trajectory_count": 300,
+  "counterfactual_count": 300,
+  "adversarial_tool_call_count": 1128,
+  "deliberate_near_duplicate_pair_removed": 1,
+  "deduplication_stats": {
+    "exact_duplicates_removed": 0,
+    "near_duplicates_removed": 1,
+    "total_duplicates_removed": 1
+  },
+  "notes": "Adversarial and counterfactual cases are kept separate from the normal training corpus. Offline trajectories are deterministic templates; use live LLM provider for natural language generation."
+}

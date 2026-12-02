@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: synthetic-banking-support-data
+Version: 0.1.0
+Summary: Synthetic mock banking support trajectories for agent training research
+Requires-Python: >=3.10
+Requires-Dist: pydantic<3,>=2.6
+Provides-Extra: dev
+Requires-Dist: pytest<9,>=8; extra == "dev"
+Provides-Extra: analysis
+Requires-Dist: pandas<3,>=2.1; extra == "analysis"
+Requires-Dist: matplotlib<4,>=3.8; extra == "analysis"

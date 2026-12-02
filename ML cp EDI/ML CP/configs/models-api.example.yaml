@@ -1,0 +1,9 @@
+# Copy these settings into configs/models.yaml when using a live API.
+# API credentials must be set in your shell environment, never in this file.
+provider: openai
+model_alias: gpt-4o-mini
+temperature: 0.4
+max_tokens: 1800
+concurrency: 2
+retries: 4
+seed: 20261103

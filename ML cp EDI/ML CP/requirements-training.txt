@@ -1,0 +1,6 @@
+# Optional dependencies for real LoRA fine-tuning and model evaluation.
+# Install a PyTorch build appropriate for your CPU/CUDA environment first if needed.
+transformers>=4.45,<5
+peft>=0.13,<1
+accelerate>=1.0,<2
+torch>=2.2

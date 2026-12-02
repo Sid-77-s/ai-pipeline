@@ -1,0 +1,27 @@
+accepted_before_dedup,benchmark_tasks,candidate_pool_size,condition,duplicates_removed,estimated_validation_pass_rate,examples_after_dedup,multi_step_completion_rate,outcome_accuracy,quality_threshold,schema_valid_rate,task_count,task_success_rate,temperature,tool_call_accuracy,training_examples,type_token_ratio,vocabulary_size
+,50,,5_seeds,,,,0.452,0.34,,1.0,,0.28,,0.34,60,,
+,50,,10_seeds,,,,0.484,0.4,,1.0,,0.36,,0.42,120,,
+,50,,20_seeds,,,,0.581,0.54,,1.0,,0.52,,0.64,240,,
+300,50,,quality_0.50,0,,300,0.581,0.54,0.5,1.0,,0.52,,0.66,300,,
+300,50,,quality_0.60,0,,300,0.581,0.54,0.6,1.0,,0.52,,0.66,300,,
+300,50,,quality_0.70,0,,300,0.581,0.54,0.7,1.0,,0.52,,0.66,300,,
+300,50,,quality_0.80,0,,300,0.581,0.54,0.8,1.0,,0.52,,0.66,300,,
+300,50,,quality_0.90,0,,300,0.581,0.54,0.9,1.0,,0.52,,0.66,300,,
+300,50,,quality_0.95,0,,300,0.581,0.54,0.95,1.0,,0.52,,0.66,300,,
+300,50,,without_deduplication,0,,300,0.581,0.54,,1.0,,0.52,,0.66,300,,
+300,50,,with_deduplication,0,,300,0.581,0.54,,1.0,,0.52,,0.66,300,,
+,,,temperature_0.0,,1.0,,,,,,,,0.0,,,0.0328,411
+,,,temperature_0.4,,0.888,,,,,,,,0.4,,,0.0319,375
+,,,temperature_0.8,,0.776,,,,,,,,0.8,,,0.0395,507
+,,,temperature_1.2,,0.664,,,,,,,,1.2,,,0.0494,634
+,44,,in_distribution,,,,0.64,0.545,,1.0,,0.545,,0.682,300,,
+,6,,category_held_out_ood,,,,0.333,0.5,,1.0,,0.333,,0.5,300,,
+,19,,single_step_tasks,,,,,0.421,,1.0,19,0.421,,0.474,300,,
+,31,,multi_step_tasks,,,,0.581,0.613,,1.0,31,0.581,,0.774,300,,
+,50,,manual_only (3 demos),,,,0.161,0.12,,1.0,,0.1,,0.1,3,,
+,50,,synthetic_only (50 demos),,,,0.452,0.34,,1.0,,0.28,,0.34,50,,
+,50,,mixed_real_synthetic (53 demos),,,,0.452,0.34,,1.0,,0.28,,0.34,53,,
+,50,0,low_quality,,,,0.0,0.4,,1.0,,0.08,,0.24,0,,
+,50,300,high_quality,,,,0.452,0.34,,1.0,,0.28,,0.34,50,,
+,50,,normal_positive_only,,,,0.452,0.34,,1.0,,0.28,,0.32,48,,
+,50,,edge_case_augmented,,,,0.516,0.36,,1.0,,0.32,,0.38,96,,

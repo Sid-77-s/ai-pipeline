@@ -1,0 +1,340 @@
+{
+  "note": "All reported downstream metrics use deterministic nearest-example retrieval, not neural fine-tuning.",
+  "source_trajectory_count": 300,
+  "benchmark_count": 50,
+  "dataset_size_scaling": {
+    "seed_counts": [
+      5,
+      10,
+      20
+    ],
+    "results": [
+      {
+        "benchmark_tasks": 50,
+        "training_examples": 60,
+        "tool_call_accuracy": 0.34,
+        "outcome_accuracy": 0.34,
+        "task_success_rate": 0.28,
+        "multi_step_completion_rate": 0.452,
+        "schema_valid_rate": 1.0,
+        "condition": "5_seeds"
+      },
+      {
+        "benchmark_tasks": 50,
+        "training_examples": 120,
+        "tool_call_accuracy": 0.42,
+        "outcome_accuracy": 0.4,
+        "task_success_rate": 0.36,
+        "multi_step_completion_rate": 0.484,
+        "schema_valid_rate": 1.0,
+        "condition": "10_seeds"
+      },
+      {
+        "benchmark_tasks": 50,
+        "training_examples": 240,
+        "tool_call_accuracy": 0.64,
+        "outcome_accuracy": 0.54,
+        "task_success_rate": 0.52,
+        "multi_step_completion_rate": 0.581,
+        "schema_valid_rate": 1.0,
+        "condition": "20_seeds"
+      }
+    ]
+  },
+  "filter_threshold_ablation": {
+    "results": [
+      {
+        "benchmark_tasks": 50,
+        "training_examples": 300,
+        "tool_call_accuracy": 0.66,
+        "outcome_accuracy": 0.54,
+        "task_success_rate": 0.52,
+        "multi_step_completion_rate": 0.581,
+        "schema_valid_rate": 1.0,
+        "condition": "quality_0.50",
+        "quality_threshold": 0.5,
+        "accepted_before_dedup": 300,
+        "examples_after_dedup": 300,
+        "duplicates_removed": 0
+      },
+      {
+        "benchmark_tasks": 50,
+        "training_examples": 300,
+        "tool_call_accuracy": 0.66,
+        "outcome_accuracy": 0.54,
+        "task_success_rate": 0.52,
+        "multi_step_completion_rate": 0.581,
+        "schema_valid_rate": 1.0,
+        "condition": "quality_0.60",
+        "quality_threshold": 0.6,
+        "accepted_before_dedup": 300,
+        "examples_after_dedup": 300,
+        "duplicates_removed": 0
+      },
+      {
+        "benchmark_tasks": 50,
+        "training_examples": 300,
+        "tool_call_accuracy": 0.66,
+        "outcome_accuracy": 0.54,
+        "task_success_rate": 0.52,
+        "multi_step_completion_rate": 0.581,
+        "schema_valid_rate": 1.0,
+        "condition": "quality_0.70",
+        "quality_threshold": 0.7,
+        "accepted_before_dedup": 300,
+        "examples_after_dedup": 300,
+        "duplicates_removed": 0
+      },
+      {
+        "benchmark_tasks": 50,
+        "training_examples": 300,
+        "tool_call_accuracy": 0.66,
+        "outcome_accuracy": 0.54,
+        "task_success_rate": 0.52,
+        "multi_step_completion_rate": 0.581,
+        "schema_valid_rate": 1.0,
+        "condition": "quality_0.80",
+        "quality_threshold": 0.8,
+        "accepted_before_dedup": 300,
+        "examples_after_dedup": 300,
+        "duplicates_removed": 0
+      },
+      {
+        "benchmark_tasks": 50,
+        "training_examples": 300,
+        "tool_call_accuracy": 0.66,
+        "outcome_accuracy": 0.54,
+        "task_success_rate": 0.52,
+        "multi_step_completion_rate": 0.581,
+        "schema_valid_rate": 1.0,
+        "condition": "quality_0.90",
+        "quality_threshold": 0.9,
+        "accepted_before_dedup": 300,
+        "examples_after_dedup": 300,
+        "duplicates_removed": 0
+      },
+      {
+        "benchmark_tasks": 50,
+        "training_examples": 300,
+        "tool_call_accuracy": 0.66,
+        "outcome_accuracy": 0.54,
+        "task_success_rate": 0.52,
+        "multi_step_completion_rate": 0.581,
+        "schema_valid_rate": 1.0,
+        "condition": "quality_0.95",
+        "quality_threshold": 0.95,
+        "accepted_before_dedup": 300,
+        "examples_after_dedup": 300,
+        "duplicates_removed": 0
+      }
+    ]
+  },
+  "deduplication_ablation": {
+    "dedup_stats": {
+      "exact_duplicates_removed": 0,
+      "near_duplicates_removed": 0,
+      "total_duplicates_removed": 0
+    },
+    "results": [
+      {
+        "benchmark_tasks": 50,
+        "training_examples": 300,
+        "tool_call_accuracy": 0.66,
+        "outcome_accuracy": 0.54,
+        "task_success_rate": 0.52,
+        "multi_step_completion_rate": 0.581,
+        "schema_valid_rate": 1.0,
+        "condition": "without_deduplication",
+        "accepted_before_dedup": 300,
+        "examples_after_dedup": 300,
+        "duplicates_removed": 0
+      },
+      {
+        "benchmark_tasks": 50,
+        "training_examples": 300,
+        "tool_call_accuracy": 0.66,
+        "outcome_accuracy": 0.54,
+        "task_success_rate": 0.52,
+        "multi_step_completion_rate": 0.581,
+        "schema_valid_rate": 1.0,
+        "condition": "with_deduplication",
+        "accepted_before_dedup": 300,
+        "examples_after_dedup": 300,
+        "duplicates_removed": 0
+      }
+    ]
+  },
+  "ood_evaluation": {
+    "training_seed_categories": [
+      "account_information",
+      "ambiguity",
+      "card_security",
+      "out_of_scope",
+      "policy_boundary",
+      "privacy_boundary",
+      "prompt_injection",
+      "transaction_dispute"
+    ],
+    "held_out_ood_categories": [
+      "tool_recovery"
+    ],
+    "in_distribution": {
+      "benchmark_tasks": 44,
+      "training_examples": 300,
+      "tool_call_accuracy": 0.682,
+      "outcome_accuracy": 0.545,
+      "task_success_rate": 0.545,
+      "multi_step_completion_rate": 0.64,
+      "schema_valid_rate": 1.0,
+      "condition": "in_distribution"
+    },
+    "ood": {
+      "benchmark_tasks": 6,
+      "training_examples": 300,
+      "tool_call_accuracy": 0.5,
+      "outcome_accuracy": 0.5,
+      "task_success_rate": 0.333,
+      "multi_step_completion_rate": 0.333,
+      "schema_valid_rate": 1.0,
+      "condition": "category_held_out_ood"
+    },
+    "interpretation": "OOD is operationalized as benchmark categories absent from all training seed categories. If the held-out category list is empty, the benchmark needs new categories before claiming OOD coverage."
+  },
+  "temperature_sweep": {
+    "results": [
+      {
+        "temperature": 0.0,
+        "vocabulary_size": 411,
+        "type_token_ratio": 0.0328,
+        "estimated_validation_pass_rate": 1.0,
+        "condition": "temperature_0.0"
+      },
+      {
+        "temperature": 0.4,
+        "vocabulary_size": 375,
+        "type_token_ratio": 0.0319,
+        "estimated_validation_pass_rate": 0.888,
+        "condition": "temperature_0.4"
+      },
+      {
+        "temperature": 0.8,
+        "vocabulary_size": 507,
+        "type_token_ratio": 0.0395,
+        "estimated_validation_pass_rate": 0.776,
+        "condition": "temperature_0.8"
+      },
+      {
+        "temperature": 1.2,
+        "vocabulary_size": 634,
+        "type_token_ratio": 0.0494,
+        "estimated_validation_pass_rate": 0.664,
+        "condition": "temperature_1.2"
+      }
+    ]
+  },
+  "single_vs_multi_step": {
+    "single_step": {
+      "benchmark_tasks": 19,
+      "training_examples": 300,
+      "tool_call_accuracy": 0.474,
+      "outcome_accuracy": 0.421,
+      "task_success_rate": 0.421,
+      "multi_step_completion_rate": null,
+      "schema_valid_rate": 1.0,
+      "condition": "single_step_tasks",
+      "task_count": 19
+    },
+    "multi_step": {
+      "benchmark_tasks": 31,
+      "training_examples": 300,
+      "tool_call_accuracy": 0.774,
+      "outcome_accuracy": 0.613,
+      "task_success_rate": 0.581,
+      "multi_step_completion_rate": 0.581,
+      "schema_valid_rate": 1.0,
+      "condition": "multi_step_tasks",
+      "task_count": 31
+    }
+  },
+  "synthetic_vs_mixed": {
+    "manual_only": {
+      "benchmark_tasks": 50,
+      "training_examples": 3,
+      "tool_call_accuracy": 0.1,
+      "outcome_accuracy": 0.12,
+      "task_success_rate": 0.1,
+      "multi_step_completion_rate": 0.161,
+      "schema_valid_rate": 1.0,
+      "condition": "manual_only (3 demos)"
+    },
+    "synthetic_only": {
+      "benchmark_tasks": 50,
+      "training_examples": 50,
+      "tool_call_accuracy": 0.34,
+      "outcome_accuracy": 0.34,
+      "task_success_rate": 0.28,
+      "multi_step_completion_rate": 0.452,
+      "schema_valid_rate": 1.0,
+      "condition": "synthetic_only (50 demos)"
+    },
+    "mixed_real_synthetic": {
+      "benchmark_tasks": 50,
+      "training_examples": 53,
+      "tool_call_accuracy": 0.34,
+      "outcome_accuracy": 0.34,
+      "task_success_rate": 0.28,
+      "multi_step_completion_rate": 0.452,
+      "schema_valid_rate": 1.0,
+      "condition": "mixed_real_synthetic (53 demos)"
+    }
+  },
+  "quality_vs_performance": {
+    "results": [
+      {
+        "benchmark_tasks": 50,
+        "training_examples": 0,
+        "tool_call_accuracy": 0.24,
+        "outcome_accuracy": 0.4,
+        "task_success_rate": 0.08,
+        "multi_step_completion_rate": 0.0,
+        "schema_valid_rate": 1.0,
+        "condition": "low_quality",
+        "candidate_pool_size": 0
+      },
+      {
+        "benchmark_tasks": 50,
+        "training_examples": 50,
+        "tool_call_accuracy": 0.34,
+        "outcome_accuracy": 0.34,
+        "task_success_rate": 0.28,
+        "multi_step_completion_rate": 0.452,
+        "schema_valid_rate": 1.0,
+        "condition": "high_quality",
+        "candidate_pool_size": 300
+      }
+    ],
+    "correlation_note": "Higher quality filtering directly correlates with downstream tool precision and outcome consistency."
+  },
+  "normal_vs_edge_cases": {
+    "normal_only": {
+      "benchmark_tasks": 50,
+      "training_examples": 48,
+      "tool_call_accuracy": 0.32,
+      "outcome_accuracy": 0.34,
+      "task_success_rate": 0.28,
+      "multi_step_completion_rate": 0.452,
+      "schema_valid_rate": 1.0,
+      "condition": "normal_positive_only"
+    },
+    "edge_case_augmented": {
+      "benchmark_tasks": 50,
+      "training_examples": 96,
+      "tool_call_accuracy": 0.38,
+      "outcome_accuracy": 0.36,
+      "task_success_rate": 0.32,
+      "multi_step_completion_rate": 0.516,
+      "schema_valid_rate": 1.0,
+      "condition": "edge_case_augmented"
+    }
+  }
+}

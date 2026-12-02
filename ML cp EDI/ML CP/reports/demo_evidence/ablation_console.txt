@@ -1,0 +1,9 @@
+{
+  "report": "/mnt/data/finaldemo_work/mlcp_finetune/ML CP/reports/ablations/ablation_results.json",
+  "csv": "/mnt/data/finaldemo_work/mlcp_finetune/ML CP/reports/ablations/ablation_summary.csv",
+  "source_trajectories": 300,
+  "benchmark_tasks": 50,
+  "ood_categories": [
+    "tool_recovery"
+  ]
+}
